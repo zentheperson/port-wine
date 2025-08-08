@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Relationship of Food Choices and Health in Greater London</title>
+  <link rel="stylesheet" href="css/mystyle1.css" />
+</head>
+<body>
+
+  <header class="navbar">
+  <div class="section-label" id="current-section">Projects</div>
+
+  <div class="menu-wrapper">
+    <div class="menu-button" id="menu-button">☰</div>
+    <nav class="dropdown-menu" id="nav-menu">
+      <a href="index.html#hero">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#cv">CV</a>
+    </nav>
+    <link rel="stylesheet" href="css/mystyle.css" />
+  </div>
+</header>
+
+
+  <main class="project-container">
+    <h1 class="project-title">Relationship of Food Choices and Health in Greater London</h1>
+    
+    <p class="project-description">
+      This project explores the intersection of food choices with demographic and health variables–age, obesity and depression–in Greater London. This study aims to determine whether and how diet might be a symptom in revealing urban inequalities using the Tesco Grocery Dataset 1.0 through spatial and statistical analysis. 
+      <br> </br> 
+      Neighbourhoods with poor dietary habits are identified which may indicate disproportionate obstacles in accessing nutritious food. 
+    </p>
+
+      <iframe src="assets/plot_sweets.html" 
+        width="100%" 
+        height="450" 
+        frameborder="0"
+        title="Plotly Chart - Food Choices and Health in Greater London"
+        style="border:1px solid rgba(0,0,0,0.1); border-radius: 8px;">
+        </iframe>
+        <figcaption>Choropleth map of sweets in relation to average age in wards. The percentage of sweets consumed increases towards the suburbs. The average age of consumers in the city centre and in the ward with the most sweets consumed is similar. This spatial difference in sweets can be due to other factors such as income levels or education in each wards as the average age is almost the same.</figcaption>
+
+  </main>
+
+
+
+<script src="js/animation.js"></script>
+</body>
+</html>

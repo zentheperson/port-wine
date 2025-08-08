@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Zann Lee</title>
+    <link rel="stylesheet" href="css/mystyle.css"> 
+    <meta charset='utf-8' />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+</head>
+<body>
+
+<!-- Hamburger Menu -->
+  <!--<header>
+    <div class="menu-button" id="menu-button">
+      ☰
+    </div>
+    <nav class="hidden-nav" id="nav">
+      <a href="#hero">Portfolio</a>
+      <a href="#about">About Me</a>
+      <a href="#projects">Projects</a>
+      <a href="#cv">CV</a>
+    </nav>
+  </header> 
+  -->
+
+
+<header class="navbar">
+  <div class="section-label" id="current-section">Home</div>
+
+  <div class="menu-wrapper">
+    <div class="menu-button" id="menu-button">☰</div>
+    <nav class="dropdown-menu" id="nav-menu">
+      <a href="#hero" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact Me</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Overlay should be directly inside body, not inside header or menu -->
+<div class="overlay" id="overlay"></div>
+
+  <!-- HERO SECTION -->
+<section class="hero" id="hero">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <div class="portfolio-label">PORTFOLIO</div>
+      <h1 class="hero-name">Zann Lee</h1>
+      <p class="hero-tagline">Urban Planning | Sustainability | Community Engagement</p>
+    </div>
+    <div class="scroll-indicator">↓</div>
+  </div>
+</section>
+
+
+  <!-- About Section -->
+  <section id="about" class="content-section">
+    <h2>About Me</h2>
+    <img src="assets/image.JPG" class="about-image">
+    <h3>MUP'25 (National University of Singapore), BSc (REAL ESTATE)'24 (National University of Singapore)</h3>
+    <p>I am a graduate from the National University of Singapore with a background in real estate and urban planning. My research interests are in governance, complexity theory and community empowerment to support more liveable and sustainable cities.
+    Both my undergraduate and master’s theses explore how mitigating wicked problems start from community empowerment, co-creation of urban solutions and shared ownership.
+    </p>
+    <h4>Interests</h4> 
+    <p>My research interests are in the Circular Economy, public/community spaces, participatory urban planning processes, governance systems, biodiversity and complexity theory.
+    It may sound like a mouthful but I'm curious about the relationship between complex ideas, and I want to examine how they shape the cities we live in. 
+   </p>
+   <h4>Hobbies</h4>
+   <p>I love reading and reviewing books (aka sharing them with whomever who will listen) , talking to people (pure elation when I have a friendly random conversation with a stranger in public) and walking around cities aimlessly!</p>
+   <img src="assets/humanity.png" class="city-image">
+   <figcaption><i>Some snapshots of love in cities// 
+    “When there is no love, not only the life of the people becomes sterile but the life of cities.”
+  — My Brilliant Friend, Elena Ferrante</i></figcaption>
+
+  </section>
+
+
+
+<!-- Projects Section -->
+<section id="projects" class="content-section">
+  <h2>Selected Projects</h2>
+
+  <!-- Swiper container -->
+  <div class="swiper-container project-swiper">
+    <div class="swiper-wrapper">
+
+      <!-- Slide 1: Project 6 -->
+      <div class="swiper-slide project-slide">
+        <a href="project6.html" class="project-link">
+          <img src="assets/wm vibrant.jpg" alt="Project 6" />
+          <h3>Beyond the Air-Conditioned Aisles: Enabling Public Markets to Thrive</h3>
+          <p>My master's thesis explores why wet markets should be revitalised, proposing that reframing them as community spaces is key to their revitalisation.</p>
+        </a>
+      </div>
+
+      <!-- Slide 2: Project 5 -->
+      <div class="swiper-slide project-slide">
+        <a href="project5.html" class="project-link">
+          <img src="assets\contamination.jpg" alt="Project 5" />
+          <h3>Sustainable Living, Stronger Ties: Can Placemaking Contribute to Successful Residential Recycling?</h3>
+          <p>My bachelor's thesis explores the low domestic recycling rates in Singapore through the Theory of Planned Behaviour; proposing placemaking as a strategy to increase household recycling through community empowerment and cultivating individual motivations.</p>
+        </a>
+      </div>
+
+      <!-- Slide 3: Project 1 -->
+      <div class="swiper-slide project-slide">
+        <a href="project1.html" class="project-link">
+          <img src="assets\vancouver.jpg" alt="Project 1" />
+          <h3>Participatory Platform for Homelessness Support</h3>
+          <p>This project tackles the homelessness crisis in the City of Vancouver by activating communities to support homeless individuals.</p>
+        </a>
+      </div>
+
+      <!-- Slide 4: Project 2 -->
+      <div class="swiper-slide project-slide">
+        <a href="project2.html" class="project-link">
+          <img src="assets\decline wm.jpg" alt="Project 2" />
+          <h3>Understanding the Decline of Singapore's Wet Markets</h3>
+          <p>This project integrates spatial analysis and crowdsourcing to explore the reasons behind the decline in popularity of Singapore's wet markets.</p>
+        </a>
+      </div>
+
+      <!-- Slide 5: Project 7 -->
+      <div class="swiper-slide project-slide">
+        <a href="project7.html" class="project-link">
+          <img src="assets\plastic.jpg" alt="Project 7" />
+          <h3>Plastic Pollution in Food Retail</h3>
+          <p>This project explores how wet markets provide a more sustainable way of food retail as opposed to supermarket.</p>
+        </a>
+      </div>
+
+      <!-- Slide 6: Project 4 -->
+      <div class="swiper-slide project-slide">
+        <a href="project4.html" class="project-link">
+          <img src="assets\travelsmart.png" alt="Project 4" />
+          <h3>TravelSmart in Singapore</h3>
+          <p>This study evaluates the impact of the Travel Smart Journeys (TSJ) North-East Line (NEL) scheme on public transportation usage.</p>
+        </a>
+      </div>
+
+      <!-- Slide 7: Project 3 -->
+      <div class="swiper-slide project-slide">
+        <a href="project3.html" class="project-link">
+        <iframe src="assets/plot_sweets.html" 
+        width="100%" 
+        height="450" 
+        frameborder="0"
+        title="Plotly Chart - Food Choices and Health in Greater London"
+        style="border:1px solid rgba(0,0,0,0.1); border-radius: 8px;">
+        </iframe>
+        <h3>Relationship of Food Choices and Health in Greater London</h3>
+        <p>This project explores the intersection of food choices with demographic and health variables–age, obesity and depression–in Greater London. </p>
+        </a>
+      </div>
+    </div>
+    <!-- Add Pagination and Navigation Buttons if needed -->
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+
+  </div>
+</section>
+
+<!-- Contacts Section -->
+<section id="contact" class="content-section">
+  <h2>If what I do interests you...</h2>
+  <p>If you’d like to collaborate, discuss potential opportunities, or explore how my skills could support your team’s goals, feel free to reach out at tukulatukan@gmail.com
+    <span id="email-link"></span>
+    <span class="block-bots" aria-hidden="true">GO AWAY SPAM BOTS!</span>
+    <noscript>
+      (Enable JavaScript to see my email)
+    </noscript>
+  </p>
+ </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 zentheperson</p>
+  </footer>
+
+
+
+<script src="js/animation.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  // Break email into parts so it's not in one piece in the HTML
+  const user = "tukulatukan";
+  const domain = "gmail.com";
+</script>
+
+</body>
+</html>
